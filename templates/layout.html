@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title if title else 'Present Day, Present Time' }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('home') }}">Layer 01: Home</a></li>
+            <li><a href="{{ url_for('about') }}">Layer 02: About</a></li>
+            <li><a href="{{ url_for('contact') }}">Layer 03: Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <p><small>(c) 2024 Close the world. Open the nExt.</small></p>
+    </footer>
+</body>
+</html>
